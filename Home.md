@@ -1,6 +1,6 @@
 Welcome to the RestaurantRecommendationSystem wiki!
 
-'''Setup Information'''
+**Setup Information**
 
 1. Move to src/ folder
 2. Run $ npm install
